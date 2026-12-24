@@ -12,7 +12,13 @@ I study Digital Game Design at Istanbul Kent University. I build games around mo
 
 | Project | Explore the code |
 | --- | --- |
+| [The Yin-Side](https://github.com/Cemal4459/The-Yin-Side) · Puzzle platformer | [Merging two spirits and checking clearance before splitting](https://github.com/Cemal4459/The-Yin-Side/blob/main/Scripts/FusionManager.cs) |
 | [Station-8](https://github.com/Cemal4459/Station-8) · First-person horror | [Scan timing, limited attempts and feedback](https://github.com/Cemal4459/Station-8/blob/main/Assets/Cemal/Scripts/SoulScanMinigame.cs) |
 | [WithoutHim](https://github.com/Cemal4459/WithoutHimQuantum) · 2D puzzle platformer | [Movement, wall jumps and dashes](https://github.com/Cemal4459/WithoutHimQuantum/blob/main/Assets/Scripts/Player/PlayerMovement.cs) |
+| [Wake Me When She's Gone](https://github.com/Cemal4459/Wake-Me-When-Shes-Gone) · Puzzle platformer | [Matching keys to gates and updating collisions](https://github.com/Cemal4459/Wake-Me-When-Shes-Gone/blob/main/Scripts/DoorSocket.cs) |
+
+## Other projects
 
 I also developed **FUTBIX**, a football trivia game. Given two clubs, can you name a player who played for both? [App Store](https://apps.apple.com/tr/app/id6833659876) · [Google Play](https://play.google.com/store/apps/details?id=com.futbix.game)
+
+I built [TEKİR](https://www.xn--kentktphanecilik-nzbb.digital/), the digital magazine website for Istanbul Kent University’s Library Club. Its [PDF.js reader](https://github.com/Cemal4459/kent-dergi/blob/main/assets/js/viewer.js) supports thumbnail navigation, zoom and full-screen reading.
