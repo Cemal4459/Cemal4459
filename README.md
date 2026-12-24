@@ -14,7 +14,7 @@ I study Digital Game Design at Istanbul Kent University. I build games around mo
 | --- | --- |
 | [The Yin-Side](https://github.com/Cemal4459/The-Yin-Side) · Puzzle platformer | [Merging two spirits and checking clearance before splitting](https://github.com/Cemal4459/The-Yin-Side/blob/main/Assets/Cemal/Scripts/FusionManager.cs) |
 | [Station-8](https://github.com/Cemal4459/Station-8) · First-person horror | [Scan timing, limited attempts and feedback](https://github.com/Cemal4459/Station-8/blob/main/Assets/Cemal/Scripts/SoulScanMinigame.cs) |
-| [WithoutHim](https://github.com/Cemal4459/WithoutHimQuantum) · 2D puzzle platformer | [Movement, wall jumps and dashes](https://github.com/Cemal4459/WithoutHimQuantum/blob/main/Assets/Scripts/Player/PlayerMovement.cs) |
+| [WithoutHim](https://github.com/Cemal4459/WithoutHim) · 2D puzzle platformer | [Movement, wall jumps and dashes](https://github.com/Cemal4459/WithoutHim/blob/main/Assets/Scripts/Player/PlayerMovement.cs) |
 | [Wake Me When She's Gone](https://github.com/Cemal4459/Wake-Me-When-Shes-Gone) · Puzzle platformer | [Matching keys to gates and updating collisions](https://github.com/Cemal4459/Wake-Me-When-Shes-Gone/blob/main/Assets/Cemal/Scripts/DoorSocket.cs) |
 
 ## Other projects
